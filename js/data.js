@@ -11,7 +11,7 @@ const AegonData = (() => {
   // products.json stores "images/products/x.jpg"; this project keeps the
   // photos in Assets/products/, so point the paths there.
   function fixImage(path) {
-    return path ? '../Assets/products/' + path.split('/').pop() : '';
+    return path ? './Assets/products/' + path.split('/').pop() : '';
   }
 
   async function getProducts() {

@@ -122,7 +122,7 @@ body {
 .hero {
   position: relative;
   min-height: 100vh;
-  background: url("../Assets/bannerimage.png")no-repeat;
+  background: url("./Assets/bannerimage.png")no-repeat;
   background-size: 100% 100%;
   display: flex;
   align-items: center;
